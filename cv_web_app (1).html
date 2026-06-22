@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV – Mohamed Rami Chouchene</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f4f9;color:#1a2e45;min-height:100vh}
+.hero{background:linear-gradient(135deg,#1a3c6e 0%,#1e5799 60%,#2d7dd2 100%);padding:44px 32px 36px;text-align:center}
+.avatar{width:88px;height:88px;border-radius:50%;background:#fff;border:3px solid rgba(255,255,255,0.4);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#1a3c6e;margin:0 auto 18px;letter-spacing:1px;box-shadow:0 2px 12px rgba(0,0,0,0.15)}
+.hero h1{font-size:24px;font-weight:700;color:#fff;margin-bottom:5px}
+.hero .subtitle{font-size:13px;color:#b8d4f0;margin-bottom:3px}
+.hero .inst{font-size:12px;color:#90b8e0}
+.contacts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.contact-link{font-size:11px;padding:5px 13px;border-radius:20px;font-weight:500;background:rgba(255,255,255,0.15);color:#e8f2ff;border:1px solid rgba(255,255,255,0.25);text-decoration:none;display:inline-flex;align-items:center;gap:5px;transition:background .2s}
+.contact-link:hover{background:rgba(255,255,255,0.28)}
+.badges{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.badge{font-size:11px;padding:4px 11px;border-radius:20px;font-weight:500;background:rgba(255,255,255,0.13);color:#d0e8ff;border:1px solid rgba(255,255,255,0.2)}
+nav{background:#fff;border-bottom:1px solid #dce8f5;display:flex;overflow-x:auto;scrollbar-width:none;box-shadow:0 1px 4px rgba(26,62,110,0.07)}
+nav::-webkit-scrollbar{display:none}
+.nav-btn{padding:13px 18px;font-size:13px;font-weight:500;color:#5a7a9a;background:none;border:none;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;display:flex;align-items:center;gap:6px}
+.nav-btn:hover{color:#1a3c6e;background:#f5f9ff}
+.nav-btn.active{color:#1a6eb5;border-bottom-color:#1a6eb5;background:#f0f7ff}
+.content{max-width:900px;margin:0 auto;padding:28px 20px}
+.section{display:none}
+.section.active{display:block}
+.section-title{font-size:17px;font-weight:600;color:#1a3c6e;margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.section-title i{color:#1a6eb5;font-size:20px}
+.card{background:#fff;border:1px solid #dce8f5;border-radius:10px;padding:18px 22px;margin-bottom:14px;box-shadow:0 1px 4px rgba(26,62,110,0.05)}
+.card:hover{border-color:#aac8e8;transition:border-color .2s}
+.card h3{font-size:15px;font-weight:600;color:#1a3c6e;margin-bottom:4px}
+.card .period{font-size:12px;color:#1a6eb5;font-weight:500;margin-bottom:7px;display:flex;align-items:center;gap:5px}
+.card p{font-size:13px;color:#4a6a8a;line-height:1.6}
+.card .thesis{font-style:italic;color:#2d6aa0;font-size:13px;margin-top:7px;padding:8px 12px;background:#eef5ff;border-left:3px solid #1a6eb5;border-radius:0 6px 6px 0}
+.mention{font-size:11px;color:#0d5c9e;background:#deeeff;padding:3px 10px;border-radius:12px;display:inline-block;margin-top:8px;border:1px solid #a8ccee}
+.pub-card{background:#fff;border:1px solid #dce8f5;border-radius:10px;padding:16px 20px;margin-bottom:12px;position:relative;overflow:hidden;box-shadow:0 1px 3px rgba(26,62,110,0.05)}
+.pub-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px}
+.pub-card.q1::before{background:#1a6eb5}
+.pub-card.q2::before{background:#e07b00}
+.pub-status{font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px;display:inline-block;margin-bottom:8px}
+.status-pub{background:#e2f5ec;color:#0d6b3a;border:1px solid #8dd0b0}
+.status-rev{background:#fff3e0;color:#b85e00;border:1px solid #f0bc7a}
+.pub-card h4{font-size:13.5px;font-weight:500;color:#1a2e45;line-height:1.5;margin-bottom:7px}
+.pub-card .authors{font-size:12px;color:#4a6a8a;margin-bottom:5px}
+.pub-card .journal{font-size:12px;color:#6a8aaa;font-style:italic;margin-bottom:8px}
+.pub-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.if-badge{font-size:11px;color:#fff;background:#1a5a9a;padding:2px 8px;border-radius:10px}
+.q1-badge{font-size:11px;background:#e2f5ec;color:#0d6b3a;padding:2px 8px;border-radius:10px;border:1px solid #8dd0b0}
+.q2-badge{font-size:11px;background:#fff3e0;color:#b85e00;padding:2px 8px;border-radius:10px;border:1px solid #f0bc7a}
+.doi-btn{font-size:11px;color:#1a6eb5;background:#eef5ff;border:1px solid #aac8e8;padding:3px 10px;border-radius:10px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;transition:all .2s}
+.doi-btn:hover{background:#1a6eb5;color:#fff}
+.chapter-card{background:#fff;border:1px solid #dce8f5;border-radius:10px;padding:16px 20px;margin-bottom:12px;border-left:3px solid #0d9e72;box-shadow:0 1px 3px rgba(26,62,110,0.05)}
+.conf-card{background:#fff;border:1px solid #dce8f5;border-radius:8px;padding:13px 17px;margin-bottom:9px;box-shadow:0 1px 2px rgba(26,62,110,0.04)}
+.conf-card h4{font-size:13px;font-weight:500;color:#1a2e45;margin-bottom:5px;line-height:1.5}
+.conf-card .conf-meta{font-size:12px;color:#6a8aaa}
+.teach-table{width:100%;border-collapse:collapse;font-size:13px}
+.teach-table th{text-align:left;padding:8px 12px;font-size:11px;font-weight:600;color:#6a8aaa;text-transform:uppercase;letter-spacing:0.5px;border-bottom:1px solid #dce8f5;background:#f8fbff}
+.teach-table td{padding:8px 12px;color:#3a5a7a;border-bottom:1px solid #eef3f9;vertical-align:top}
+.teach-table tr:hover td{background:#f5f9ff}
+.inst-header{font-size:13px;font-weight:600;color:#1a6eb5;margin:20px 0 10px;display:flex;align-items:center;gap:7px}
+.exp-card{display:flex;gap:14px;background:#fff;border:1px solid #dce8f5;border-radius:10px;padding:15px 18px;margin-bottom:10px;box-shadow:0 1px 3px rgba(26,62,110,0.04)}
+.exp-dot{width:10px;height:10px;border-radius:50%;background:#1a6eb5;margin-top:5px;flex-shrink:0}
+.exp-content h4{font-size:14px;font-weight:500;color:#1a2e45;margin-bottom:3px}
+.exp-content .period{font-size:12px;color:#1a6eb5;margin-bottom:4px;display:flex;align-items:center;gap:5px}
+.exp-content p{font-size:13px;color:#4a6a8a;line-height:1.5}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:9px}
+.skill-pill{background:#fff;border:1px solid #dce8f5;border-radius:8px;padding:10px 12px;text-align:center;font-size:12.5px;color:#2d5a8e;display:flex;align-items:center;gap:7px;justify-content:center;box-shadow:0 1px 2px rgba(26,62,110,0.05)}
+.skill-pill i{color:#1a6eb5;font-size:16px}
+.lang-row{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #eef3f9}
+.lang-name{font-size:14px;font-weight:500;color:#1a2e45;width:80px}
+.lang-bar{flex:1;height:6px;background:#dce8f5;border-radius:3px;overflow:hidden}
+.lang-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,#1a5a9a,#2d7dd2)}
+.lang-level{font-size:12px;color:#6a8aaa;width:100px;text-align:right}
+.sub-section{margin-bottom:26px}
+.sub-title{font-size:12px;font-weight:600;color:#1a6eb5;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:13px;padding-bottom:6px;border-bottom:2px solid #dce8f5}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px}
+.stat-box{background:#fff;border:1px solid #dce8f5;border-radius:10px;padding:14px;text-align:center;box-shadow:0 1px 4px rgba(26,62,110,0.06)}
+.stat-box .num{font-size:26px;font-weight:700;color:#1a6eb5;margin-bottom:3px}
+.stat-box .lbl{font-size:11px;color:#6a8aaa;text-transform:uppercase;letter-spacing:0.4px}
+.pfe-list{font-size:12px;color:#4a6a8a;line-height:1.9;padding-left:16px}
+.review-item{display:flex;align-items:center;gap:10px;padding:9px 13px;background:#fff;border-radius:8px;margin-bottom:7px;border:1px solid #dce8f5}
+.review-item i{color:#e07b00;font-size:16px}
+.review-item span{font-size:13px;color:#3a5a7a}
+.axes-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.axe-box{background:#f5f9ff;border-radius:8px;padding:12px 14px;border-left:3px solid #1a6eb5}
+.axe-box h4{font-size:13px;font-weight:500;color:#1a3c6e;margin-bottom:4px}
+.axe-box p{font-size:12px;color:#5a7a9a}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="avatar">MRC</div>
+  <h1>Mohamed Rami Chouchene</h1>
+  <p class="subtitle">PhD en Sciences Économiques · Enseignant-Chercheur</p>
+  <p class="inst">Horizon School of Digital Business – Sousse, Tunisie</p>
+
+  <div class="contacts">
+    <a class="contact-link" href="mailto:ramychouchene@live.fr"><i class="ti ti-mail"></i>ramychouchene@live.fr</a>
+    <a class="contact-link" href="https://orcid.org/0009-0001-7848-8849" target="_blank"><i class="ti ti-id"></i>ORCID</a>
+    <a class="contact-link" href="https://www.scopus.com/authid/detail.uri?authorId=59729196600" target="_blank"><i class="ti ti-database"></i>Scopus</a>
+    <a class="contact-link" href="https://www.webofscience.com/wos/author/record/PRR-2831-2026" target="_blank"><i class="ti ti-atom"></i>Web of Science</a>
+    <a class="contact-link" href="https://scholar.google.com/citations?user=bbl0FSMAAAAJ&hl=fr&oi=ao" target="_blank"><i class="ti ti-school"></i>Google Scholar</a>
+    <a class="contact-link" href="https://www.linkedin.com/in/chouchene-m-r" target="_blank"><i class="ti ti-brand-linkedin"></i>LinkedIn</a>
+  </div>
+
+  <div class="badges">
+    <span class="badge"><i class="ti ti-chart-bar"></i> Économétrie appliquée</span>
+    <span class="badge"><i class="ti ti-leaf"></i> Finance durable & ESG</span>
+    <span class="badge"><i class="ti ti-world"></i> SDGs & Microfinance</span>
+  </div>
+</div>
+
+<nav>
+  <button class="nav-btn active" onclick="show('accueil',this)"><i class="ti ti-home"></i>Accueil</button>
+  <button class="nav-btn" onclick="show('diplomes',this)"><i class="ti ti-school"></i>Diplômes</button>
+  <button class="nav-btn" onclick="show('enseignement',this)"><i class="ti ti-chalkboard"></i>Enseignement</button>
+  <button class="nav-btn" onclick="show('publications',this)"><i class="ti ti-file-text"></i>Publications</button>
+  <button class="nav-btn" onclick="show('conferences',this)"><i class="ti ti-microphone"></i>Conférences</button>
+  <button class="nav-btn" onclick="show('experience',this)"><i class="ti ti-briefcase"></i>Expériences</button>
+  <button class="nav-btn" onclick="show('competences',this)"><i class="ti ti-tool"></i>Compétences</button>
+</nav>
+
+<div class="content">
+
+<!-- ACCUEIL -->
+<div id="accueil" class="section active">
+  <div class="stats-grid">
+    <div class="stat-box"><div class="num">4</div><div class="lbl">Articles publiés</div></div>
+    <div class="stat-box"><div class="num">5</div><div class="lbl">Sous révision</div></div>
+    <div class="stat-box"><div class="num">5</div><div class="lbl">Conférences intl.</div></div>
+    <div class="stat-box"><div class="num">10+</div><div class="lbl">Années d'ens.</div></div>
+  </div>
+
+  <div class="card">
+    <h3>Profil académique</h3>
+    <p style="margin-top:8px;line-height:1.8">Docteur en Sciences Économiques (Université de Sfax, 2021), spécialisé en économétrie appliquée des données de panel (System-GMM), gouvernance bancaire, finance durable, ESG/greenwashing, microfinance et Objectifs de Développement Durable. Enseignant-chercheur actif avec des publications dans des revues classées Q1/Q2 à haut facteur d'impact (JEM IF=8.4, Energy Policy IF=9.2, JFRA IF=4.2).</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-bottom:12px">Axes de recherche</h3>
+    <div class="axes-grid">
+      <div class="axe-box" style="border-left-color:#1a6eb5"><h4>Gouvernance & Stabilité financière</h4><p>Prise de risque, valeur de charte, indépendance du conseil</p></div>
+      <div class="axe-box" style="border-left-color:#0d9e72"><h4>Finance, Inclusion & Durabilité</h4><p>Microfinance, FinTech, ESG, transition énergétique, SDGs</p></div>
+      <div class="axe-box" style="border-left-color:#e07b00"><h4>Méthodes quantitatives avancées</h4><p>System-GMM, intégrale de Choquet, données de panel</p></div>
+      <div class="axe-box" style="border-left-color:#9b3eb5"><h4>Risques géopolitiques & Climat</h4><p>Modération par le risque géopolitique, résilience climatique</p></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-bottom:12px">Identifiants académiques</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <a href="https://orcid.org/0009-0001-7848-8849" target="_blank" style="text-decoration:none;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f5f9ff;border-radius:8px;border:1px solid #dce8f5">
+        <i class="ti ti-id" style="color:#1a6eb5;font-size:20px"></i>
+        <div><div style="font-size:12px;font-weight:600;color:#1a3c6e">ORCID</div><div style="font-size:11px;color:#6a8aaa">0009-0001-7848-8849</div></div>
+      </a>
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=59729196600" target="_blank" style="text-decoration:none;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f5f9ff;border-radius:8px;border:1px solid #dce8f5">
+        <i class="ti ti-database" style="color:#e07b00;font-size:20px"></i>
+        <div><div style="font-size:12px;font-weight:600;color:#1a3c6e">Scopus</div><div style="font-size:11px;color:#6a8aaa">ID: 59729196600</div></div>
+      </a>
+      <a href="https://www.webofscience.com/wos/author/record/PRR-2831-2026" target="_blank" style="text-decoration:none;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f5f9ff;border-radius:8px;border:1px solid #dce8f5">
+        <i class="ti ti-atom" style="color:#0d9e72;font-size:20px"></i>
+        <div><div style="font-size:12px;font-weight:600;color:#1a3c6e">Web of Science</div><div style="font-size:11px;color:#6a8aaa">PRR-2831-2026</div></div>
+      </a>
+      <a href="https://scholar.google.com/citations?user=bbl0FSMAAAAJ&hl=fr&oi=ao" target="_blank" style="text-decoration:none;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f5f9ff;border-radius:8px;border:1px solid #dce8f5">
+        <i class="ti ti-school" style="color:#9b3eb5;font-size:20px"></i>
+        <div><div style="font-size:12px;font-weight:600;color:#1a3c6e">Google Scholar</div><div style="font-size:11px;color:#6a8aaa">Mohamed Rami CHOUCHENE</div></div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- DIPLÔMES -->
+<div id="diplomes" class="section">
+  <div class="section-title"><i class="ti ti-school"></i>Diplômes & Formation académique</div>
+  <div class="card">
+    <div class="period"><i class="ti ti-calendar"></i>2014 – 2021</div>
+    <h3>Doctorat en Sciences Économiques</h3>
+    <p>Faculté des Sciences Économiques et de Gestion de Sfax · Université de Sfax</p>
+    <div class="thesis">« Atteindre les objectifs de développement durable dans les pays à moyen et faible revenu : le rôle de la microfinance »</div>
+    <span class="mention">Très Honorable</span>
+  </div>
+  <div class="card">
+    <div class="period"><i class="ti ti-calendar"></i>2011 – 2014</div>
+    <h3>Mastère de Recherche en Économie – Banque & Finance Internationale</h3>
+    <p>Faculté des Sciences Économiques et de Gestion de Mahdia · Université de Monastir</p>
+    <div class="thesis">« La relation entre gouvernance, prise de risque et la valeur de charte : analyse théorique et vérifications empiriques »</div>
+    <span class="mention">Bien</span>
+  </div>
+  <div class="card">
+    <div class="period"><i class="ti ti-calendar"></i>2008 – 2011</div>
+    <h3>Licence Fondamentale en Gestion – Finance</h3>
+    <p>Faculté de Droit et des Sciences Économiques et Politiques de Sousse · Université de Sousse</p>
+    <span class="mention">Assez Bien</span>
+  </div>
+  <div class="card">
+    <div class="period"><i class="ti ti-calendar"></i>2007 – 2008</div>
+    <h3>Baccalauréat en Mathématiques</h3>
+    <span class="mention">Passable</span>
+  </div>
+</div>
+
+<!-- ENSEIGNEMENT -->
+<div id="enseignement" class="section">
+  <div class="section-title"><i class="ti ti-chalkboard"></i>Activités d'enseignement & Encadrement</div>
+
+  <div class="inst-header"><i class="ti ti-building"></i>Horizon School of Digital Business – Sousse (2024/2025 →)</div>
+  <div class="card" style="margin-bottom:20px"><p style="font-size:13px;color:#4a6a8a">Enseignant-Chercheur en poste depuis octobre 2025. Modules : Économétrie Appliquée, Analyse Quantitative, Ingénierie Financière.</p></div>
+
+  <div class="inst-header"><i class="ti ti-building"></i>ISFF Sousse – Université de Sousse (2022/2023 → 2024/2025)</div>
+  <table class="teach-table">
+    <thead><tr><th>Module</th><th>Filière / Niveau</th><th>Type</th><th>Volume</th></tr></thead>
+    <tbody>
+      <tr><td>Économétrie appliquée à la finance</td><td>L3 Finance</td><td>TD</td><td>12h / sem.</td></tr>
+      <tr><td>Techniques de Prévision</td><td>L3 Finance</td><td>TD</td><td>9h / sem.</td></tr>
+      <tr><td>Statistiques inférentielles</td><td>L2 MFBA</td><td>TD</td><td>4,5h / sem.</td></tr>
+      <tr><td>Analyse</td><td>L1 Tronc commun</td><td>TD</td><td>6h / sem.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="inst-header"><i class="ti ti-building"></i>IHEC Sousse (2021/2022)</div>
+  <table class="teach-table">
+    <thead><tr><th>Module</th><th>Filière / Niveau</th><th>Type</th><th>Volume</th></tr></thead>
+    <tbody>
+      <tr><td>Statistiques descriptives et probabilités</td><td>L1 Gestion</td><td>TD</td><td>9h / sem.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="inst-header"><i class="ti ti-building"></i>FSEGS Sousse (2018/2019)</div>
+  <table class="teach-table">
+    <thead><tr><th>Module</th><th>Filière</th><th>Type</th><th>Volume</th></tr></thead>
+    <tbody>
+      <tr><td>Techniques financières et actuarielles</td><td>L3 Monnaie, Finance & Banque</td><td>TD</td><td>3h / sem.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="inst-header"><i class="ti ti-building"></i>FSEGGM Mahdia – Université de Monastir (2014/2015)</div>
+  <table class="teach-table">
+    <thead><tr><th>Module</th><th>Filière</th><th>Type</th><th>Volume</th></tr></thead>
+    <tbody>
+      <tr><td>Mathématique financière</td><td>L1 Gestion</td><td>TD</td><td>4,5h / sem.</td></tr>
+      <tr><td>Finance internationale</td><td>L3 Finance</td><td>TD</td><td>3h / sem.</td></tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top:26px" class="sub-title">Encadrement PFE (2022–2025) – ISFF Sousse</div>
+  <div class="card">
+    <h3 style="margin-bottom:9px;font-size:13px;color:#2d5a8e">Filière Finance & MFBA – Sélection de titres encadrés</h3>
+    <ul class="pfe-list">
+      <li>Plan d'affaires : Société de gestion de déchets, DASRI</li>
+      <li>Digitalisation et inclusion financière : cas de la Poste Tunisienne</li>
+      <li>La transformation digitale dans le secteur bancaire : cas de l'UIB</li>
+      <li>Financement du commerce international par les techniques documentaires : cas de l'UIB</li>
+      <li>The effectiveness of monetary policy in Tunisia</li>
+      <li>Décision d'octroi crédit mourabaha : cas de société X</li>
+      <li>L'impact de la politique monétaire sur la performance bancaire : cas de la BIAT</li>
+      <li>Les déterminants des crédits non performants</li>
+      <li>Analyse financière : Cas de l'UBCI</li>
+      <li>Digitalisation des services bancaires et inclusion financière – Cas d'Attijari Banque</li>
+      <li>Création d'une ferme hydroponique / Plateforme eco-waste pro</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PUBLICATIONS -->
+<div id="publications" class="section">
+  <div class="section-title"><i class="ti ti-file-text"></i>Productions scientifiques</div>
+
+  <div class="sub-section">
+    <div class="sub-title">Articles publiés</div>
+
+    <div class="pub-card q1">
+      <span class="pub-status status-pub">✓ Publié</span>
+      <h4>FinTech and the sustainable development goals: Global evidence from economic, environmental, and social dimensions</h4>
+      <div class="authors">Mohamed Rami Chouchene, Houssam Ben Ammar, Sami Ben Jabeur (2026)</div>
+      <div class="journal">Journal of Environmental Management, 400, 128725</div>
+      <div class="pub-meta">
+        <span class="if-badge">IF = 8.4</span><span class="q1-badge">Q1</span>
+        <a class="doi-btn" href="https://doi.org/10.1016/j.jenvman.2026.128725" target="_blank"><i class="ti ti-external-link"></i>DOI</a>
+      </div>
+    </div>
+
+    <div class="pub-card q1">
+      <span class="pub-status status-pub">✓ Publié</span>
+      <h4>Market liquidity and sustainable governance: evidence from ESG and gender diversity interactions</h4>
+      <div class="authors">Talbi, N., Gallas, S., & Chouchene, M. R. (2026)</div>
+      <div class="journal">Journal of Financial Reporting & Accounting, 1–30</div>
+      <div class="pub-meta">
+        <span class="if-badge">IF = 4.2</span><span class="q1-badge">Q1</span>
+        <a class="doi-btn" href="https://doi.org/10.1108/jfra-08-2025-0620" target="_blank"><i class="ti ti-external-link"></i>DOI</a>
+      </div>
+    </div>
+
+    <div class="pub-card q2">
+      <span class="pub-status status-pub">✓ Publié</span>
+      <h4>Beyond ESG: Is Climate Performance the Key Driver of Financial Success in China's Fossil Fuel Industry?</h4>
+      <div class="authors">Salma Gallas, Mohamed Rami Chouchene (2026)</div>
+      <div class="journal">International Journal of Energy Sector Management</div>
+      <div class="pub-meta">
+        <span class="if-badge">IF = 3.3</span><span class="q2-badge">Q2</span>
+        <a class="doi-btn" href="https://doi.org/10.1108/IJESM-05-2025-0052" target="_blank"><i class="ti ti-external-link"></i>DOI</a>
+      </div>
+    </div>
+
+    <div class="pub-card q2">
+      <span class="pub-status status-pub">✓ Publié</span>
+      <h4>Greenwashing Illusion and Financial Performance: The Moderating role of environmental practices</h4>
+      <div class="authors">Gallas, S., Chouchene, M. R., & Bouzgarrou, H. (2025)</div>
+      <div class="journal">Business Strategy & Development, 8(4)</div>
+      <div class="pub-meta">
+        <span class="if-badge">IF = 4.2</span><span class="q2-badge">Q2</span>
+        <a class="doi-btn" href="https://doi.org/10.1002/bsd2.70234" target="_blank"><i class="ti ti-external-link"></i>DOI</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Articles soumis – sous révision</div>
+
+    <div class="pub-card q1">
+      <span class="pub-status status-rev">⟳ Sous révision</span>
+      <h4>From Green Policies to Economic Value: The Mediating Role of the Energy Transition and the Moderating Power of Geopolitical Risk</h4>
+      <div class="authors">Houssam Ben Ammar, Mohamed Rami Chouchene, Sami Ben Jabeur, Hichem Rezgui</div>
+      <div class="journal">Energy Policy</div>
+      <div class="pub-meta"><span class="if-badge">IF = 9.2</span><span class="q1-badge">Q1</span></div>
+    </div>
+
+    <div class="pub-card q1">
+      <span class="pub-status status-rev">⟳ Sous révision</span>
+      <h4>Digital Finance as a Tool for Climate Adaptation: A Global Panel Analysis</h4>
+      <div class="authors">Mohamed Rami Chouchene, Nihed Mrabet, Islem Khefecha</div>
+      <div class="journal">Climate and Development</div>
+      <div class="pub-meta"><span class="if-badge">IF = 4.7</span><span class="q1-badge">Q1</span></div>
+    </div>
+
+    <div class="pub-card q2">
+      <span class="pub-status status-rev">⟳ Sous révision</span>
+      <h4>Gender Equality and Climate Vulnerability in Developing Countries: Evidence from a Panel Analysis</h4>
+      <div class="authors">Nihed Mrabet, Mohamed Rami Chouchene</div>
+      <div class="journal">Development Policy Review</div>
+      <div class="pub-meta"><span class="if-badge">IF = 1.4</span><span class="q2-badge">Q2</span></div>
+    </div>
+
+    <div class="pub-card q2">
+      <span class="pub-status status-rev">⟳ Sous révision</span>
+      <h4>Assessing the Role of Microfinance in Achieving Sustainable Development Goals in Low- and Middle-Income Countries</h4>
+      <div class="authors">Mohamed Rami Chouchene, Nihed Mrabet, Islem Khefecha</div>
+      <div class="journal">International Journal of Development Issues</div>
+      <div class="pub-meta"><span class="if-badge">CiteScore = 3.2</span><span class="q2-badge">Q2</span></div>
+    </div>
+
+    <div class="pub-card q1">
+      <span class="pub-status status-rev">⟳ Sous révision</span>
+      <h4>Does board independence mitigate the financial and payout consequences of corporate CO₂ emissions? Evidence from the S&P 500</h4>
+      <div class="authors">Talbi, N., Gallas, S., & Chouchene, M. R.</div>
+      <div class="journal">Business Strategy & Development</div>
+      <div class="pub-meta"><span class="if-badge">IF = 4.2</span><span class="q1-badge">Q1</span></div>
+    </div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Chapitre de livre</div>
+    <div class="chapter-card">
+      <span class="pub-status status-pub" style="margin-bottom:8px;display:inline-block">✓ Publié – Springer, 2024</span>
+      <h4 style="font-size:14px;font-weight:500;color:#1a2e45;margin-bottom:7px;line-height:1.5">A Fuzzy Approach to Assessing Progress Towards the Sustainable Development Goals Using Choquet Integral Aggregation</h4>
+      <div style="font-size:12px;color:#4a6a8a;margin-bottom:5px">Chouchene, M.R., Mrabet, N., Khefacha, I.</div>
+      <div style="font-size:12px;color:#6a8aaa;font-style:italic;margin-bottom:10px">In: Ben Ali, M.S., Lechman, E. (eds) Sustainable Economic Development. Springer, Singapore.</div>
+      <a class="doi-btn" href="https://doi.org/10.1007/978-981-97-3767-3_6" target="_blank"><i class="ti ti-external-link"></i>DOI: 10.1007/978-981-97-3767-3_6</a>
+    </div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Évaluation par les pairs (Reviewer)</div>
+    <div class="review-item"><i class="ti ti-check"></i><span>Structural Change and Economic Dynamics</span></div>
+    <div class="review-item"><i class="ti ti-check"></i><span>Global Economics Research</span></div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Thèse & Mémoire</div>
+    <div class="card">
+      <div class="period"><i class="ti ti-file-certificate"></i>Thèse de doctorat · 2021</div>
+      <div class="thesis">« Atteindre les objectifs de développement durable dans les pays à moyen et faible revenu : le rôle de la microfinance »</div>
+      <p style="margin-top:7px;font-size:12px;color:#6a8aaa">Faculté des Sciences Économiques et de Gestion de Sfax · Université de Sfax</p>
+    </div>
+    <div class="card">
+      <div class="period"><i class="ti ti-file"></i>Mémoire de mastère · 2014</div>
+      <div class="thesis">« La relation entre gouvernance, prise de risque et la valeur de charte : analyse théorique et vérifications empiriques »</div>
+      <p style="margin-top:7px;font-size:12px;color:#6a8aaa">Faculté des Sciences Économiques et de Gestion de Mahdia · Université de Monastir</p>
+    </div>
+  </div>
+</div>
+
+<!-- CONFÉRENCES -->
+<div id="conferences" class="section">
+  <div class="section-title"><i class="ti ti-microphone"></i>Conférences & Événements scientifiques</div>
+
+  <div class="sub-section">
+    <div class="sub-title">Communications internationales</div>
+    <div class="conf-card">
+      <h4>Greenwashing Illusion and Financial Performance: The Moderating Role of Environmental Practices</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> Third ISCAE-ESCT International Symposium · 7–9 Juillet 2025 · Mannouba, Tunisie</div>
+    </div>
+    <div class="conf-card">
+      <h4>The Role of FinTech in Achieving Sustainable Development Goals (SDGs)</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> 3rd MICMFE-2025 · 11–12 Avril 2025 · Kairouan, Tunisie</div>
+    </div>
+    <div class="conf-card">
+      <h4>La résilience climatique : quel est le rôle joué par le paiement digital ?</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> Eurêka'24 International Conference · 19–21 Décembre 2024 · Sousse, Tunisie</div>
+    </div>
+    <div class="conf-card">
+      <h4>A Proposal for SDG Achieving Index using a Fuzzy Choquet Integral Aggregation</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> BETA 2022 · 17–19 Novembre 2022 · Sousse, Tunisie</div>
+    </div>
+    <div class="conf-card">
+      <h4>Can microfinance contribute to achieving sustainable development goals in low- and middle-income countries?</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> CISEM 2022 · 13–15 Mai 2022 · Mahdia, Tunisie</div>
+    </div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Journées doctorales & participations</div>
+    <div class="conf-card">
+      <h4>La microfinance et le développement économique : étude des expériences et simulation pour la Tunisie</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> Journées de l'École Doctorale de Sfax · 13–15 Avril 2016 · Sousse</div>
+    </div>
+    <div class="conf-card">
+      <h4>Participation – CISEM 2017</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> 5–7 Mai 2017 · Mahdia, Tunisie</div>
+    </div>
+    <div class="conf-card">
+      <h4>Participation – 3ème JEFA 2017</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> 28–29 Avril 2017 · Mahdia, Tunisie</div>
+    </div>
+    <div class="conf-card">
+      <h4>Séminaire en Pédagogie Universitaire</h4>
+      <div class="conf-meta"><i class="ti ti-map-pin"></i> Février 2017 · Sfax, Tunisie</div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPÉRIENCES -->
+<div id="experience" class="section">
+  <div class="section-title"><i class="ti ti-briefcase"></i>Expériences professionnelles</div>
+  <div class="exp-card"><div class="exp-dot"></div><div class="exp-content">
+    <div class="period"><i class="ti ti-calendar"></i>Juin – Septembre 2014</div>
+    <h4>Stage professionnel – MEDIGRAIN</h4>
+    <p>Négociation de contrats de change à terme · Suivi de la trésorerie quotidienne</p>
+  </div></div>
+  <div class="exp-card"><div class="exp-dot"></div><div class="exp-content">
+    <div class="period"><i class="ti ti-calendar"></i>Avril – Mai 2014</div>
+    <h4>Recensement Général de la Population et de l'Habitat (RGPH 2014)</h4>
+    <p>Agent recenseur</p>
+  </div></div>
+  <div class="exp-card"><div class="exp-dot"></div><div class="exp-content">
+    <div class="period"><i class="ti ti-calendar"></i>Août – Septembre 2012</div>
+    <h4>Stage professionnel – BIAT, Agence Ali Balhouane Sousse</h4>
+    <p>Relation client · Conseil et négociation de produits bancaires</p>
+  </div></div>
+  <div class="exp-card"><div class="exp-dot"></div><div class="exp-content">
+    <div class="period"><i class="ti ti-calendar"></i>Août – Octobre 2011</div>
+    <h4>Stage professionnel – MEDIGRAIN</h4>
+    <p>Transactions financières · Rapprochements bancaires · Gestion des fichiers import/export</p>
+  </div></div>
+  <div class="exp-card"><div class="exp-dot"></div><div class="exp-content">
+    <div class="period"><i class="ti ti-calendar"></i>Juin – Septembre 2010</div>
+    <h4>Stage – La Poste, Bureau de Kalaa Kebira</h4>
+    <p>Relation clients · Transactions comptables</p>
+  </div></div>
+</div>
+
+<!-- COMPÉTENCES -->
+<div id="competences" class="section">
+  <div class="section-title"><i class="ti ti-tool"></i>Compétences & Langues</div>
+
+  <div class="sub-section">
+    <div class="sub-title">Logiciels & Outils statistiques</div>
+    <div class="skill-grid">
+      <div class="skill-pill"><i class="ti ti-chart-dots"></i>STATA</div>
+      <div class="skill-pill"><i class="ti ti-brand-python"></i>Python</div>
+      <div class="skill-pill"><i class="ti ti-chart-bar"></i>R</div>
+      <div class="skill-pill"><i class="ti ti-trending-up"></i>EViews</div>
+      <div class="skill-pill"><i class="ti ti-math-function"></i>GAMS</div>
+      <div class="skill-pill"><i class="ti ti-file-code"></i>LaTeX</div>
+      <div class="skill-pill"><i class="ti ti-table"></i>MS Office</div>
+    </div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Formations complémentaires</div>
+    <div class="card">
+      <div style="display:flex;flex-direction:column;gap:0">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #eef3f9"><span style="font-size:13px;color:#1a2e45">LaTeX – Traitement de texte scientifique</span><span style="font-size:11px;color:#6a8aaa">Juin–Juil. 2018 · 12h</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #eef3f9"><span style="font-size:13px;color:#1a2e45">Modélisation EGC avec GAMS (Statique vs Dynamique)</span><span style="font-size:11px;color:#6a8aaa">Juin 2018 · 22h</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #eef3f9"><span style="font-size:13px;color:#1a2e45">Développement et Finance Durable</span><span style="font-size:11px;color:#6a8aaa">Fév. 2017 · 18h</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:9px 0"><span style="font-size:13px;color:#1a2e45">Théories et Politiques Macroéconomiques</span><span style="font-size:11px;color:#6a8aaa">Fév. 2016 · 20h</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub-section">
+    <div class="sub-title">Langues</div>
+    <div class="card">
+      <div class="lang-row"><span class="lang-name">Arabe</span><div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div><span class="lang-level">Langue maternelle</span></div>
+      <div class="lang-row"><span class="lang-name">Français</span><div class="lang-bar"><div class="lang-fill" style="width:92%"></div></div><span class="lang-level">Maîtrisée</span></div>
+      <div class="lang-row" style="border:none"><span class="lang-name">Anglais</span><div class="lang-bar"><div class="lang-fill" style="width:85%"></div></div><span class="lang-level">Maîtrisée</span></div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+function show(id,btn){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
